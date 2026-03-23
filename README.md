@@ -101,7 +101,7 @@ smart-ecommerce-checkout/
 
 ### 1. Clone the Repositoryn
 ```
-git clone https://github.com/Sourav-jp/smart-ecommerce-sourav.git
+git clone https://github.com/Sourav-jp/smart-ecom-sourav
 cd smart-ecommerce-checkout
 ```
 
